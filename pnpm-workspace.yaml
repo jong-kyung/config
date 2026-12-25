@@ -1,11 +1,11 @@
 packages:
   - packages/*
 catalog:
-  "@oxlint/plugins": 1.79.0
-  "@types/node": ^26.1.1
-  jscpd: 5.2.0
-  knip: 6.35.1
-  typescript: ^7.0.2
+  "@oxlint/plugins": 1.99.0
+  "@types/node": ^26.6.12
+  jscpd: 5.4.4
+  knip: 6.57.0
+  typescript: ^7.1.2
   vite: npm:@voidzero-dev/vite-plus-core@1.0.0
   vite-plus: 1.0.0
 overrides:
